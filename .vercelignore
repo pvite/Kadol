@@ -6,3 +6,4 @@ CNAME
 .gitignore
 .DS_Store
 **/.DS_Store
+.env*

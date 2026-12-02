@@ -1,0 +1,11 @@
+{
+  "name": "kadol",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "dependencies": {
+    "resend": "^6.38.0"
+  }
+}

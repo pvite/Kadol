@@ -48,10 +48,7 @@
     </section>
 
     <div class="wrap contact">
-      <form id="contact-form" class="form" action="https://formsubmit.co/ajax/contacto@kadol.cl" method="POST" novalidate>
-        <input type="hidden" name="_subject" value="Nuevo contacto desde kadoluniformes.cl">
-        <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_captcha" value="false">
+      <form id="contact-form" class="form" action="/api/contacto" method="POST" novalidate>
         <input type="hidden" name="familia" value="">
         <div class="hp" aria-hidden="true"><label>No completar <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
         <label class="field field--full">Nombre
@@ -182,5 +179,6 @@
       });
     })();
   </script>
+  <script src="assets/js/mail.js" defer></script>
 </body>
 </html>
